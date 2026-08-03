@@ -16,8 +16,8 @@
     "next": ">=14.0.0"
   },
   "devDependencies": {
-    "@types/react": "^19.2.14",
-    "react": "^19.2.6",
+    "@types/react": "^19.2.18",
+    "react": "^19.2.8",
     "typescript": "^6.0.3"
   }
 }
